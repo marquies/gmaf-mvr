@@ -1,7 +1,13 @@
 package de.swa.ui;
 
 import java.io.File;
-import java.io.RandomAccessFile;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 import java.util.Vector;
 
 import de.swa.gmaf.api.GMAF_SessionFactory;
@@ -87,10 +93,47 @@ public class Configuration {
 		if (!f.exists()) f.mkdirs();
 	}
 	
+	/** the defaults, tracked in git and shared by everyone */
+	public static final String CONFIG_FILE = "conf" + File.separatorChar + "gmaf.config";
+	/** this machine's settings, git-ignored; every key it lists replaces that key's default lines */
+	public static final String LOCAL_CONFIG_FILE = "conf" + File.separatorChar + "gmaf.local.config";
+
+	/**
+	 * The effective config lines: the defaults, with every key that the local
+	 * file sets replaced by the local file's lines for it. Repeated keys within
+	 * one file keep their usual meaning (collectionPath lines add up).
+	 */
+	static List<String> effectiveConfigLines(File defaults, File local) throws IOException {
+		List<String> defaultLines = settingLines(defaults);
+		if (!local.isFile()) return defaultLines;
+		List<String> localLines = settingLines(local);
+		Set<String> overridden = new HashSet<String>();
+		for (String line : localLines) overridden.add(key(line));
+		List<String> merged = new ArrayList<String>();
+		for (String line : defaultLines) {
+			if (!overridden.contains(key(line))) merged.add(line);
+		}
+		merged.addAll(localLines);
+		return merged;
+	}
+
+	private static List<String> settingLines(File f) throws IOException {
+		// ISO-8859-1 reads any byte, as RandomAccessFile.readLine did before.
+		List<String> lines = new ArrayList<String>();
+		for (String line : Files.readAllLines(f.toPath(), StandardCharsets.ISO_8859_1)) {
+			if (line.isEmpty() || line.startsWith("#") || line.indexOf('=') < 0) continue;
+			lines.add(line);
+		}
+		return lines;
+	}
+
+	private static String key(String line) {
+		return line.substring(0, line.indexOf('=')).trim();
+	}
+
 	public void reload() {
 		try {
-			RandomAccessFile rf = new RandomAccessFile("conf" + File.separatorChar + "gmaf.config", "r");
-			String line = "";
+			List<String> lines = effectiveConfigLines(new File(CONFIG_FILE), new File(LOCAL_CONFIG_FILE));
 			String collectionName = "";
 			String graphCodeRepo = "";
 			String exportFolder = "";
@@ -118,9 +161,7 @@ public class Configuration {
 			String graphCodeStrategyClass = "de.swa.gc.DefaultGraphCodeStrategy";
 			String lowCoverageEarlyReturn = "true";
 
-			while ((line = rf.readLine()) != null) {
-				if (line.equals("")) continue;
-				if (line.startsWith("#")) continue;
+			for (String line : lines) {
 				try {
 					if (line.startsWith("collectionName")) {
 						collectionName = line.substring(line.indexOf("=") + 1, line.length()).trim();
