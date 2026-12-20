@@ -162,6 +162,16 @@ Workflow: `.github/workflows/maven.yml`
 
 The `export/` directory contains generated outputs such as GraphML, JSON, XML, and Neo4j-ready exports based on the sample collection.
 
+### Sample video
+
+`collection/kitten-jumping-on-bamboo-mat.mp4` (4.3 s, 854×480, H.264/AAC) is the collection's video sample. It is "Kitten jumping on bamboo mat" by Fumikas Sagisavas, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitten_jumping_on_bamboo_mat.webm), converted from WebM.
+
+No processing plugin is enabled in `conf/plugin.config`, so its MMFG `mmfgs/kitten-jumping-on-bamboo-mat.mp4.mmfg` is annotated by hand (`detectedBy = manual`):
+
+- the whole clip: `animal` → `cat` → `kitten` (`white`, `fur`, `pink ears`, `paws`, `tail`), `bamboo mat` (`round`, `brown`), `wooden floor`, `indoor` (`top view`)
+- timed actions, in ms from the start: `jumping` 0–1000, `turning` 1000–1700, `crouching` and `grooming` → `licking paws` 1700–4333
+- `shot0` spans the whole clip (0–4333 ms); the web UI player takes the clip's time range from it
+
 ## Contributing
 
 Keep changes aligned with the existing package layout and Maven build. Add tests alongside changed code, and run `mvn test` before submitting work.
