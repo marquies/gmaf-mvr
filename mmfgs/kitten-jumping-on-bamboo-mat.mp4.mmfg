@@ -1,0 +1,515 @@
+<de.swa.mmfg.MMFG>
+  <nodes>
+    <de.swa.mmfg.Node>
+      <name>shot0</name>
+      <childNodes>
+        <de.swa.mmfg.Node>
+          <name>jumping</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context>
+                <name>Default</name>
+                <id>c4ba1da2-e04c-4d3d-b0c4-e0b9b754be47</id>
+              </context>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context>
+                <name>Default</name>
+                <id>c056f460-ffe3-4761-9165-c9f6c1bb5282</id>
+              </context>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+          <timerange>
+            <begin>1970-01-01 00:00:00.0 UTC</begin>
+            <end>1970-01-01 00:00:01.0 UTC</end>
+            <nodes>
+              <de.swa.mmfg.Node reference="../../.."/>
+            </nodes>
+            <isUniversalTime>true</isUniversalTime>
+            <isRelativeTime>true</isRelativeTime>
+          </timerange>
+        </de.swa.mmfg.Node>
+        <de.swa.mmfg.Node>
+          <name>turning</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+          <timerange>
+            <begin>1970-01-01 00:00:01.0 UTC</begin>
+            <end>1970-01-01 00:00:01.700 UTC</end>
+            <nodes>
+              <de.swa.mmfg.Node reference="../../.."/>
+            </nodes>
+            <isUniversalTime>true</isUniversalTime>
+            <isRelativeTime>true</isRelativeTime>
+          </timerange>
+        </de.swa.mmfg.Node>
+        <de.swa.mmfg.Node>
+          <name>crouching</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+          <timerange>
+            <begin>1970-01-01 00:00:01.700 UTC</begin>
+            <end>1970-01-01 00:00:04.333 UTC</end>
+            <nodes>
+              <de.swa.mmfg.Node reference="../../.."/>
+            </nodes>
+            <isUniversalTime>true</isUniversalTime>
+            <isRelativeTime>true</isRelativeTime>
+          </timerange>
+        </de.swa.mmfg.Node>
+        <de.swa.mmfg.Node>
+          <name>grooming</name>
+          <childNodes>
+            <de.swa.mmfg.Node>
+              <name>licking paws</name>
+              <childNodes>
+                <de.swa.mmfg.Node>
+                  <name>paws</name>
+                  <childNodes/>
+                  <weights>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                      <weight>0.5</weight>
+                    </de.swa.mmfg.Weight>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                      <weight>1.0</weight>
+                    </de.swa.mmfg.Weight>
+                  </weights>
+                  <technicalAttributes/>
+                  <semanticRelationships/>
+                  <compositionRelationships/>
+                  <assetLinks/>
+                  <detectedBy>manual</detectedBy>
+                </de.swa.mmfg.Node>
+              </childNodes>
+              <weights>
+                <de.swa.mmfg.Weight>
+                  <context reference="../../../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                  <weight>0.5</weight>
+                </de.swa.mmfg.Weight>
+                <de.swa.mmfg.Weight>
+                  <context reference="../../../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                  <weight>1.0</weight>
+                </de.swa.mmfg.Weight>
+              </weights>
+              <technicalAttributes/>
+              <semanticRelationships/>
+              <compositionRelationships/>
+              <assetLinks/>
+              <detectedBy>manual</detectedBy>
+              <timerange>
+                <begin>1970-01-01 00:00:01.700 UTC</begin>
+                <end>1970-01-01 00:00:04.333 UTC</end>
+                <nodes>
+                  <de.swa.mmfg.Node reference="../../.."/>
+                </nodes>
+                <isUniversalTime>true</isUniversalTime>
+                <isRelativeTime>true</isRelativeTime>
+              </timerange>
+            </de.swa.mmfg.Node>
+          </childNodes>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+          <timerange>
+            <begin>1970-01-01 00:00:01.700 UTC</begin>
+            <end>1970-01-01 00:00:04.333 UTC</end>
+            <nodes>
+              <de.swa.mmfg.Node reference="../../.."/>
+            </nodes>
+            <isUniversalTime>true</isUniversalTime>
+            <isRelativeTime>true</isRelativeTime>
+          </timerange>
+        </de.swa.mmfg.Node>
+      </childNodes>
+      <weights>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+          <weight>0.5</weight>
+        </de.swa.mmfg.Weight>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+          <weight>1.0</weight>
+        </de.swa.mmfg.Weight>
+      </weights>
+      <technicalAttributes/>
+      <semanticRelationships/>
+      <compositionRelationships/>
+      <assetLinks/>
+      <detectedBy>manual</detectedBy>
+      <timerange>
+        <begin>1970-01-01 00:00:00.0 UTC</begin>
+        <end>1970-01-01 00:00:04.333 UTC</end>
+        <nodes>
+          <de.swa.mmfg.Node reference="../../.."/>
+        </nodes>
+        <isUniversalTime>true</isUniversalTime>
+        <isRelativeTime>true</isRelativeTime>
+      </timerange>
+    </de.swa.mmfg.Node>
+    <de.swa.mmfg.Node>
+      <name>animal</name>
+      <childNodes>
+        <de.swa.mmfg.Node>
+          <name>cat</name>
+          <childNodes>
+            <de.swa.mmfg.Node>
+              <name>kitten</name>
+              <childNodes>
+                <de.swa.mmfg.Node>
+                  <name>white</name>
+                  <childNodes/>
+                  <weights>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                      <weight>0.5</weight>
+                    </de.swa.mmfg.Weight>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                      <weight>1.0</weight>
+                    </de.swa.mmfg.Weight>
+                  </weights>
+                  <technicalAttributes/>
+                  <semanticRelationships/>
+                  <compositionRelationships/>
+                  <assetLinks/>
+                  <detectedBy>manual</detectedBy>
+                </de.swa.mmfg.Node>
+                <de.swa.mmfg.Node>
+                  <name>fur</name>
+                  <childNodes/>
+                  <weights>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                      <weight>0.5</weight>
+                    </de.swa.mmfg.Weight>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                      <weight>1.0</weight>
+                    </de.swa.mmfg.Weight>
+                  </weights>
+                  <technicalAttributes/>
+                  <semanticRelationships/>
+                  <compositionRelationships/>
+                  <assetLinks/>
+                  <detectedBy>manual</detectedBy>
+                </de.swa.mmfg.Node>
+                <de.swa.mmfg.Node>
+                  <name>pink ears</name>
+                  <childNodes/>
+                  <weights>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                      <weight>0.5</weight>
+                    </de.swa.mmfg.Weight>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                      <weight>1.0</weight>
+                    </de.swa.mmfg.Weight>
+                  </weights>
+                  <technicalAttributes/>
+                  <semanticRelationships/>
+                  <compositionRelationships/>
+                  <assetLinks/>
+                  <detectedBy>manual</detectedBy>
+                </de.swa.mmfg.Node>
+                <de.swa.mmfg.Node reference="../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+                <de.swa.mmfg.Node>
+                  <name>tail</name>
+                  <childNodes/>
+                  <weights>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                      <weight>0.5</weight>
+                    </de.swa.mmfg.Weight>
+                    <de.swa.mmfg.Weight>
+                      <context reference="../../../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                      <weight>1.0</weight>
+                    </de.swa.mmfg.Weight>
+                  </weights>
+                  <technicalAttributes/>
+                  <semanticRelationships/>
+                  <compositionRelationships/>
+                  <assetLinks/>
+                  <detectedBy>manual</detectedBy>
+                </de.swa.mmfg.Node>
+                <de.swa.mmfg.Node reference="../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+                <de.swa.mmfg.Node reference="../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]"/>
+                <de.swa.mmfg.Node reference="../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]"/>
+                <de.swa.mmfg.Node reference="../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]"/>
+              </childNodes>
+              <weights>
+                <de.swa.mmfg.Weight>
+                  <context reference="../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+                  <weight>0.5</weight>
+                </de.swa.mmfg.Weight>
+                <de.swa.mmfg.Weight>
+                  <context reference="../../../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+                  <weight>1.0</weight>
+                </de.swa.mmfg.Weight>
+              </weights>
+              <technicalAttributes/>
+              <semanticRelationships/>
+              <compositionRelationships/>
+              <assetLinks/>
+              <detectedBy>manual</detectedBy>
+            </de.swa.mmfg.Node>
+          </childNodes>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+        </de.swa.mmfg.Node>
+      </childNodes>
+      <weights>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+          <weight>0.5</weight>
+        </de.swa.mmfg.Weight>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+          <weight>1.0</weight>
+        </de.swa.mmfg.Weight>
+      </weights>
+      <technicalAttributes/>
+      <semanticRelationships/>
+      <compositionRelationships/>
+      <assetLinks/>
+      <detectedBy>manual</detectedBy>
+    </de.swa.mmfg.Node>
+    <de.swa.mmfg.Node>
+      <name>bamboo mat</name>
+      <childNodes>
+        <de.swa.mmfg.Node>
+          <name>round</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+        </de.swa.mmfg.Node>
+        <de.swa.mmfg.Node>
+          <name>brown</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+        </de.swa.mmfg.Node>
+      </childNodes>
+      <weights>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+          <weight>0.5</weight>
+        </de.swa.mmfg.Weight>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+          <weight>1.0</weight>
+        </de.swa.mmfg.Weight>
+      </weights>
+      <technicalAttributes/>
+      <semanticRelationships/>
+      <compositionRelationships/>
+      <assetLinks/>
+      <detectedBy>manual</detectedBy>
+    </de.swa.mmfg.Node>
+    <de.swa.mmfg.Node>
+      <name>wooden floor</name>
+      <childNodes/>
+      <weights>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+          <weight>0.5</weight>
+        </de.swa.mmfg.Weight>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+          <weight>1.0</weight>
+        </de.swa.mmfg.Weight>
+      </weights>
+      <technicalAttributes/>
+      <semanticRelationships/>
+      <compositionRelationships/>
+      <assetLinks/>
+      <detectedBy>manual</detectedBy>
+    </de.swa.mmfg.Node>
+    <de.swa.mmfg.Node>
+      <name>indoor</name>
+      <childNodes>
+        <de.swa.mmfg.Node>
+          <name>top view</name>
+          <childNodes/>
+          <weights>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+              <weight>0.5</weight>
+            </de.swa.mmfg.Weight>
+            <de.swa.mmfg.Weight>
+              <context reference="../../../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+              <weight>1.0</weight>
+            </de.swa.mmfg.Weight>
+          </weights>
+          <technicalAttributes/>
+          <semanticRelationships/>
+          <compositionRelationships/>
+          <assetLinks/>
+          <detectedBy>manual</detectedBy>
+        </de.swa.mmfg.Node>
+      </childNodes>
+      <weights>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight/context"/>
+          <weight>0.5</weight>
+        </de.swa.mmfg.Weight>
+        <de.swa.mmfg.Weight>
+          <context reference="../../../../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/weights/de.swa.mmfg.Weight[2]/context"/>
+          <weight>1.0</weight>
+        </de.swa.mmfg.Weight>
+      </weights>
+      <technicalAttributes/>
+      <semanticRelationships/>
+      <compositionRelationships/>
+      <assetLinks/>
+      <detectedBy>manual</detectedBy>
+    </de.swa.mmfg.Node>
+    <de.swa.mmfg.Node reference="../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]"/>
+    <de.swa.mmfg.Node reference="../de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]"/>
+  </nodes>
+  <timeranges>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/timerange"/>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/timerange"/>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]/timerange"/>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]/timerange"/>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/timerange"/>
+    <de.swa.mmfg.Timerange reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/childNodes/de.swa.mmfg.Node/timerange"/>
+  </timeranges>
+  <generalMetadata>
+    <id>f379b476-17d1-3a5b-a96e-9376437eaf1b</id>
+    <longitude>0</longitude>
+    <latitude>0</latitude>
+    <aperture>0.0</aperture>
+    <exposure>0.0</exposure>
+    <focalLength>0</focalLength>
+    <resolution>0</resolution>
+    <width>854</width>
+    <height>480</height>
+    <date>2024-09-12 20:34:35.0 UTC</date>
+    <fileSize>490199</fileSize>
+    <iso>0</iso>
+    <shutterSpeed>0</shutterSpeed>
+    <fileName>kitten-jumping-on-bamboo-mat.mp4</fileName>
+  </generalMetadata>
+  <locations/>
+  <allNodes>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[2]/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[5]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[3]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[3]/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[3]/childNodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[4]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[5]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node[5]/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[2]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[3]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/childNodes/de.swa.mmfg.Node"/>
+    <de.swa.mmfg.Node reference="../../nodes/de.swa.mmfg.Node/childNodes/de.swa.mmfg.Node[4]/childNodes/de.swa.mmfg.Node"/>
+  </allNodes>
+  <collectionElements/>
+</de.swa.mmfg.MMFG>
