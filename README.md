@@ -114,6 +114,19 @@ Key properties:
 - `collectionProcessor` — pluggable collection processor (e.g. `DefaultCollectionProcessor`) for scaled similarity/recommendation runs.
 - `collectionManager` — collection implementation class (default `DefaultMMFGCollection`).
 
+### `conf/gmaf.local.config` — your own settings
+`conf/gmaf.config` holds the shared defaults and should not carry anyone's machine-specific
+paths. Put your own settings in `conf/gmaf.local.config` instead: it is git-ignored, and
+every key it sets replaces that key from `conf/gmaf.config`; everything else keeps the
+default. List only what you change, e.g.
+
+```
+collectionPath = /path/to/my/assets
+graphCodeRepository = gc-my-assets
+```
+
+Several `collectionPath` lines in the local file add up, and together replace the default ones.
+
 ### `conf/plugin.config`
 Line-delimited, class-per-plugin. Empty lines and `#` comments are ignored. Built-in stubs (EXIF, Google Vision, MPEG7 importers, text detection) are included but commented out; add or remove entries to change the active plugin set.
 
