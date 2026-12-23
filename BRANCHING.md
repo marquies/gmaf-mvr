@@ -2,11 +2,25 @@
 
 ## Linie
 
-`master` ist der **einzige** Langzeitbranch und immer auslieferbar. Es gibt kein `develop`.
+`master` ist der Entwicklungsbranch und immer auslieferbar. Es gibt kein `develop`. Daneben
+gibt es nur die Semesterbranches (siehe unten).
 
 - Arbeit passiert auf kurzlebigen Branches: `feat/…`, `fix/…`, `ci/…`, `docs/…`, `test/…`
 - Keine direkten Commits auf `master` — Alles über Pull Requests, **Squash-Merge**
 - Nach dem Merge wird der Branch gelöscht
+
+## Semesterbranches
+
+Studierende arbeiten ein Semester lang auf einem festen Stand: `semester/<Jahr>-<ws|ss>`,
+z.B. `semester/2026-ws`, abgezweigt von `master`. Der Workspace (`repos.txt`) checkt diesen
+Branch aus.
+
+- Ein Fix, den Studierende brauchen, landet zuerst auf `master` und kommt dann per PR mit
+  `git cherry-pick -x <commit>` auf den Semesterbranch. Andere Aenderungen nimmt der
+  Semesterbranch nicht auf
+- Braucht ein abhaengiges Repository den Fix, wird vom Semesterbranch eine Patch-Version
+  `vX.Y.Z` getaggt
+- Semesterbranches werden nicht geloescht und nicht force-gepusht
 
 ## Releases
 
@@ -46,7 +60,7 @@ sie trägt weiterhin die Basisversion.
 - Bei Agenten-PRs: Diff gegen die Vorgabe prüfen. „CI grün" ist kein Beweis,
   dass die Änderung das Richtige tut
 
-## Branch-Schutz auf `master`
+## Branch-Schutz auf `master` und `semester/**`
 
 Empfohlen (Repository-Settings → Branches):
 
