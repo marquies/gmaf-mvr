@@ -32,7 +32,7 @@ Runs JUnit via Maven Surefire. Test sources are under `src/test`.
 
 ### Artifact
 
-- Group/artifact: `de.swa:gmaf-mvr:1.0.6`
+- Group/artifact: `de.swa:gmaf-mvr`, version in `pom.xml`
 - Type: `jar`
 - Final name: `GMAF`
 
@@ -152,6 +152,7 @@ Workflow: `.github/workflows/maven.yml`
 - Branches: `master` is the only long-lived branch. Open pull requests against it.
 - Snapshots: every push to `master` publishes the `-SNAPSHOT` version from `pom.xml` to GitHub Packages.
 - Releases: pushing a tag such as `v1.0.7` builds and tests that commit, publishes version `1.0.7` to GitHub Packages and creates a GitHub Release with the JAR.
+- After a release, `pom.xml` on `master` moves to the next `-SNAPSHOT` version. GitHub Packages does not overwrite a published version, so a release version left on `master` makes every snapshot publish fail with 409 Conflict.
 - Test results: JUnit report action writes `**/target/surefire-reports/TEST-*.xml`
 - Code coverage: JaCoCo instruments tests and writes `target/site/jacoco/` (HTML/XML/CSV).
   The workflow prints a line-coverage summary to the job summary, uploads the full
