@@ -52,6 +52,15 @@ class ProcessingJobsTest {
 		throw new AssertionError("job " + id + " did not finish");
 	}
 
+	private static void awaitStatus(ProcessingJobs jobs, String id, ProcessingJob.Status status) throws Exception {
+		for (int i = 0; i < 200; i++) {
+			if (jobs.get(id).getStatus() == status)
+				return;
+			Thread.sleep(25);
+		}
+		throw new AssertionError("job " + id + " never reached " + status);
+	}
+
 	@Test
 	void submit_returnsAQueuedJobAtOnce_whileProcessingStillRuns() throws Exception {
 		ProcessingJobs jobs = jobs();
@@ -147,6 +156,9 @@ class ProcessingJobsTest {
 			never.await(10, TimeUnit.SECONDS);
 			return mmfg();
 		}).getId();
+		// wait until the worker has saved RUNNING and blocks on the latch; otherwise
+		// that save can land after the restart below marked the job FAILED
+		awaitStatus(before, id, ProcessingJob.Status.RUNNING);
 
 		ProcessingJob job = jobs().get(id); // a new instance on the same folders, as after a restart
 

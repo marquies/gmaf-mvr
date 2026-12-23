@@ -24,12 +24,22 @@ class JobStore {
 		folder.mkdirs();
 	}
 
-	/** writes to a temp file first, so a reader never sees a half-written job */
+	/**
+	 * writes to a temp file first, so a reader never sees a half-written job. The
+	 * temp file is unique per write: another JobStore on the same folder (e.g. a
+	 * restarted service while an old worker still finishes) may save the same job
+	 * at the same time, and a shared temp name let one writer move the other's
+	 * file away (NoSuchFileException).
+	 */
 	synchronized void save(ProcessingJob job) throws IOException {
 		Path target = file(job.getId()).toPath();
-		Path tmp = new File(folder, job.getId() + ".json.tmp").toPath();
-		Files.write(tmp, gson.toJson(job).getBytes(StandardCharsets.UTF_8));
-		Files.move(tmp, target, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+		Path tmp = Files.createTempFile(folder.toPath(), job.getId() + ".", ".json.tmp");
+		try {
+			Files.write(tmp, gson.toJson(job).getBytes(StandardCharsets.UTF_8));
+			Files.move(tmp, target, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+		} finally {
+			Files.deleteIfExists(tmp);
+		}
 	}
 
 	/** returns null for an unknown id */
