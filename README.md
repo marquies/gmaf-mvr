@@ -172,6 +172,22 @@ No processing plugin is enabled in `conf/plugin.config`, so its MMFG `mmfgs/kitt
 - timed actions, in ms from the start: `jumping` 0–1000, `turning` 1000–1700, `crouching` and `grooming` → `licking paws` 1700–4333
 - `shot0` spans the whole clip (0–4333 ms); the web UI player takes the clip's time range from it
 
+### Sample CMMCO
+
+`collection/vr-session-with-heart-rate.cmmco` is a CMMCO (a ZIP with a `manifest.json`) from a
+VR session on a Meta Quest headset on 2024-05-02, published with the consent of the person who
+recorded it. `manifest.json` lists its parts:
+
+- `MMCO`, `renderedvideo`: the headset's screen recording (`com.DefaultCompany.MyProject-20240502-201538.mp4`, 14.5 s, 1920x1080, silent audio track)
+- `PD`, `heartrate`: a Garmin activity (`.fit`) with two CSV exports; `*.fit_data.csv` has one row per second with timestamp, altitude and heart rate (70 to 86 bpm)
+- `SRD`, `scenegraph`: the headset's Android log during the session (`odh_logs_*.txt`)
+
+Its MMFG `mmfgs/vr-session-with-heart-rate.cmmco.mmfg` is annotated by hand (`detectedBy = manual`):
+`virtual reality`, `heart rate`, `scene graph`, the low-poly `virtual world` with `tree`, `lawn`
+and `sky`, and timed nodes in ms from the start of the video: `menu` 0-2000, `avatar` 4000-9500,
+`controller` 6000-7500, `looking around` 9500-14451. `fileExtensions` in `conf/gmaf.config`
+includes `cmmco`, so the collection picks it up.
+
 ## Contributing
 
 Keep changes aligned with the existing package layout and Maven build. Add tests alongside changed code, and run `mvn test` before submitting work.
