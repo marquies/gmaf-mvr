@@ -208,3 +208,6 @@ replay_pid*
 
 # per-machine GMAF settings (overrides conf/gmaf.config, see README)
 conf/gmaf.local.config
+
+# macOS Finder metadata
+.DS_Store
