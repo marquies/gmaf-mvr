@@ -11,9 +11,9 @@ name: Java CI with Maven
 on:
   workflow_dispatch:
   push:
-    branches: [ "master" ]
+    branches: [ "master", "semester/**" ]
   pull_request:
-    branches: [ "master" ]
+    branches: [ "master", "semester/**" ]
 
 permissions:
     contents: read
