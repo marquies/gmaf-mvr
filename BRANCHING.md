@@ -19,15 +19,11 @@
 GitHub Packages ist **unveränderlich**. Sobald eine Version existiert, scheitert jeder
 weitere Deploy derselben Version mit `HTTP 409 Conflict`.
 
-Deshalb veröffentlicht die CI keine feste Version, sondern pro Commit eine eindeutige:
-
-```
-Basis aus pom.xml (z.B. 1.0.7)  →  1.0.7-<sha7>
-```
-
-Der Schritt `Set unique package version for this commit` setzt das zur Laufzeit per
-`mvn versions:set -DgenerateBackupPoms=false`. Die POM im Repository bleibt unverändert —
-sie trägt weiterhin die Basisversion.
+Deshalb traegt `master` immer eine `-SNAPSHOT`-Version (z.B. `1.1.1-SNAPSHOT`): Maven
+legt jeden Snapshot-Deploy unter einem eigenen Zeitstempel ab, die CI veroeffentlicht so
+jeden Commit auf `master`. Nach einem Release `vX.Y.Z` wird die POM auf `master` auf die
+naechste `-SNAPSHOT`-Version gesetzt; bleibt dort eine Release-Version stehen, scheitert
+jeder Snapshot-Deploy mit `409`.
 
 ## Rechte
 
